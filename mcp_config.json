@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ferramentas": {
+      "command": "${PYTHON_AGENTE:-python}",
+      "args": ["servidor_mcp.py"]
+    }
+  }
+}

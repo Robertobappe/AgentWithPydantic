@@ -1,3 +1,6 @@
-# Pydantic AI só com o cliente do Groq (mais leve que o pacote completo "pydantic-ai").
-# Para usar Gemini, troque por: pydantic-ai-slim[groq,google]
-pydantic-ai-slim[groq]
+# Pydantic AI com o cliente do Groq e o cliente MCP.
+# Para usar Gemini, acrescente "google": pydantic-ai-slim[groq,mcp,google]
+pydantic-ai-slim[groq,mcp]
+
+# SDK oficial do MCP, usado pelo servidor_mcp.py (versão 2: mcp.server.mcpserver)
+mcp>=2.3
